@@ -1,0 +1,8 @@
+Correct Password:
+Key = 1010
+Unlock = 1
+Alarm = 0
+Wrong Password:
+Key = 1100
+Unlock = 0
+Alarm = 1
